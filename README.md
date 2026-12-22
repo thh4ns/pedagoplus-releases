@@ -64,7 +64,10 @@ Connectez-vous ensuite avec votre **compte Pédago+ habituel**.
 
 ## Mises à jour
 
-Quand une nouvelle version sort, Pédago+ vous le propose à l’ouverture. Acceptez : l’application s’installe et redémarre toute seule. Rien ne s’installe sans votre accord, et chaque mise à jour est vérifiée avant d’être installée.
+À partir de la version **0.2.8**, Pédago+ vous propose chaque nouvelle version à l’ouverture. Acceptez : l’application s’installe et redémarre toute seule. Rien ne s’installe sans votre accord, et chaque mise à jour est vérifiée avant d’être installée.
+
+> [!NOTE]
+> Vous avez une version plus ancienne ? Téléchargez la dernière et installez-la par-dessus. C’est à faire une seule fois.
 
 [Voir toutes les versions](https://github.com/thh4ns/pedagoplus-releases/releases)
 
